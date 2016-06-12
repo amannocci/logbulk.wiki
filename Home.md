@@ -1,6 +1,6 @@
 # Logbulk
 
-1. [What Is Logbulk?](#what)
+1. [[What Is Logbulk?|what-is-logbulk]
 2. [What Is Logbulk For?](#)
 3. [What Problem Does Logbulk Solve?](#)
 4. [What Design Principles Underlie Logbulk?](#)
