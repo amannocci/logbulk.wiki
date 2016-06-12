@@ -1,2 +1,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
+* [How it Works](How-it-Works)
+* [How To Use](How-To-Use)
+* [Configuration](Configuration)
+* [Plugins](Plugins)
+* [End-to-End Examples](End-to-End-Examples)
