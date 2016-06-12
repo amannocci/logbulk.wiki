@@ -6,4 +6,4 @@
 4. [What Design Principles Underlie Logbulk?](#)
 5. [How Does Logbulk Accomplish Its Goals?](#)
 
-## [What Is Logbulk?](#what)
+## What Is Logbulk?
